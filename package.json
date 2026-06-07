@@ -1,0 +1,13 @@
+{
+  "name": "zto-xinjiang-order-entry",
+  "version": "1.0.0",
+  "description": "中通快运新疆批发客户自动录单状态机 Skill",
+  "license": "MIT",
+  "keywords": [
+    "openclaw-skill",
+    "zto",
+    "中通快运",
+    "browser-automation",
+    "agent-browser"
+  ]
+}
